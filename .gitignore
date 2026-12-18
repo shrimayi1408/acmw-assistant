@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+
+# Data and secrets (never upload)
+data/
+credentials.json
+token.json
+.env
+backend/app.db
+backend/users.json
+
+# Node / frontend
+node_modules/
+
+# Mac
+.DS_Store
