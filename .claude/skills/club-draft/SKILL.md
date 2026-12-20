@@ -5,7 +5,8 @@ description: Drafts ACM-W emails, newsletter blurbs, Instagram captions and othe
 
 # Club Draft
 
-Club documents live in `data/raw/<year>/` (board meeting notes, ELC notes, Officer Resources, Training Documents, events schedules and budgets).
+Club documents live in `data/raw/<year>/` (board meeting notes, ELC notes, Officer Resources, Training Documents, events schedules and budgets). To read a .docx file, run exactly `textutil -convert txt -stdout "<file>"`, one file at a time. Don't use Read on .docx files, and don't combine it with other commands.
+For upcoming events, check the newest board meeting notes and the events schedule first. Open only the files you need.
 
 ## 1. Look for a template first
 
