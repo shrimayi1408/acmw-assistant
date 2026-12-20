@@ -22,5 +22,7 @@ while True:
     question = input("\nAsk about ACM-W (or 'quit'): ")
     if question.lower() == "quit":
         break
+    if not question:
+        continue
     print("Thinking...")
     print(ask(question))
