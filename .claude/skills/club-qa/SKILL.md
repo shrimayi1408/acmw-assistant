@@ -5,7 +5,7 @@ description: Answers questions about ACM-W's past events, meetings and templates
 
 # Club Q&A
 
-1. Search the files in `data/raw/` before answering. Use folder and file names to find likely documents, then read them. For .docx files, run `textutil -convert txt -stdout "<file>"` to get the text.
+1. Search the files in `data/text/` with Grep before answering. They're plain text copies of the club docs. If there are matches from different years, prefer the newest unless the question says otherwise.
 2. Answer only from what the documents say. Never guess names, dates or numbers.
 3. Name the source document after each fact.
 4. If the answer isn't there, say "I couldn't find this in the club docs" and also add "ask the board."
@@ -14,3 +14,4 @@ description: Answers questions about ACM-W's past events, meetings and templates
 7. An event being listed doesn't prove it happened. Look for "How did this go?" feedback, and check later meetings for it.
 8. Say what time period your answer covers.
 9. School and age are separate questions. If there's no written rule, say to ask the board.
+10. If a "Last week" section lists an event with feedback, count it as having happened, even if some details are missing. Don't decide an event didn't happen based on indirect clues. If something is unclear, say what's unclear instead of excluding it.
