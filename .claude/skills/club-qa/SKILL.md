@@ -5,7 +5,7 @@ description: Answers questions about ACM-W's past events, meetings and templates
 
 # Club Q&A
 
-1. Search the files in `data/text/` with Grep before answering. They're plain text copies of the club docs. If there are matches from different years, prefer the newest unless the question says otherwise.
+1. Search the files for the current year in `data/text/Board Meeting Notes/` and for last year in `data/text/Archive/2025-2026/` with Grep before answering. They're plain text copies of the club docs. If there are matches from different years, prefer the newest unless the question says otherwise.
 2. Answer only from what the documents say. Never guess names, dates or numbers.
 3. Name the source document after each fact.
 4. If the answer isn't there, say "I couldn't find this in the club docs" and also add "ask the board."

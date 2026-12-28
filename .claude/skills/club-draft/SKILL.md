@@ -5,7 +5,7 @@ description: Drafts ACM-W emails, newsletter blurbs, Instagram captions and othe
 
 # Club Draft
 
-Club documents are plain text copies in `data/text/<year>/` (board meeting notes, ELC notes, Officer Resources, Training Documents, events schedules). Search them with Grep first. If there are matches from different years, prefer the newest unless the question says otherwise.
+Club documents are plain text copies in `data/text/Board Meeting Notes/` (board meeting notes, ELC notes, Officer Resources, Training Documents, events schedules). Search them with Grep first. If there are matches from different years, prefer the newest unless the question says otherwise. For last years events do the above but in `data/text/Archive/2025-2026/`.
 
 ## 1. Look for a template first
 

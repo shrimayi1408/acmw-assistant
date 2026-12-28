@@ -4,15 +4,18 @@ from pathlib import Path
 
 PROJECT = Path(__file__).parent 
 TEXT = PROJECT / "data" / "text"
-SYSTEM = ("All of the club's text documents are provided in the input, each starting "
-          "with a === path === header. Answer from them first. "
-          "Use the club-qa skill for questions and club-draft for emails, captions "
-          "and other messages. Only search data/ with Grep or Read when the answer "
-          "isn't in the provided documents. Just print finished drafts.")
+SYSTEM = ("The club's current documents are provided in the input, each starting "
+        "with a === path === header. Older years, including last year (2025-2026), "
+        "are NOT included: they are in data/text/Archive/. For questions about past "
+        "years, search there with Grep and Read. "
+        "Use the club-qa skill for questions and club-draft for emails, captions "
+        "and other messages. Just print finished drafts.")
 def load_docs():
     parts = []
     for f in sorted(TEXT.rglob("*.txt")):
         if f.name.startswith("Copy of"):   # skip duplicates
+            continue
+        if "Archive" in f.relative_to(TEXT).parts:   # old years: search, don't send
             continue
         parts.append(f"=== {f.relative_to(TEXT)} ===\n{f.read_text()}")
     return "\n\n".join(parts)
