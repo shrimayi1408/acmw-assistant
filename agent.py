@@ -1,7 +1,9 @@
 import subprocess
 import json
 from pathlib import Path
+import shutil
 
+CLAUDE = shutil.which("claude") or str(Path.home() / ".local/bin/claude")
 PROJECT = Path(__file__).parent 
 TEXT = PROJECT / "data" / "text"
 SYSTEM = ("The club's current documents are provided in the input, each starting "
@@ -25,10 +27,10 @@ DOCS = load_docs()   # runs once when agent.py starts
 session_id = None  
 def ask(question):
     global session_id
-    cmd = ["claude", "-p", question,
+    cmd = ["CLAUDE", "-p", question,
            "--output-format", "json",
            "--model", "sonnet",
-           "--allowedTools", "Skill,Read,Glob,Grep",
+           "--allowedTools", "Skill,Read,Glob,Grep", #Glob=Global search/matching chars, Grep=print every line that matches search pattern
            "--disallowedTools", "Bash,Agent,Edit,Write",
            "--permission-mode", "dontAsk",
            "--append-system-prompt", SYSTEM]
